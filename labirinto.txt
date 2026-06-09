@@ -1,0 +1,11 @@
+Stanze: Atrio, Biblioteca, Aula
+StanzeBuie: Cantina lanterna
+StanzeMagiche: Laboratorio 3
+StanzeBloccate: Studio nord passepartout
+Inizio: Atrio
+Vincente: Biblioteca
+Attrezzi: Atrio osso 1, Laboratorio lanterna 2, Cantina passepartout 1
+Maghi: Laboratorio Merlino Sono_il_grande_mago_Merlino! bacchetta 2
+Cani: Atrio Fufi Grrr_Arf! osso collare 1
+Streghe: Cantina Morgana Ihihih_benvenuto_nel_buio!
+Uscite: Atrio nord Biblioteca, Biblioteca sud Atrio, Atrio est Laboratorio, Laboratorio ovest Atrio, Atrio ovest Cantina, Cantina est Atrio, Biblioteca nord Studio, Studio sud Biblioteca
